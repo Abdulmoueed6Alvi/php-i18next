@@ -1,0 +1,38 @@
+{
+    "name": "abdulmoueed6alvi/i18next",
+    "description": "i18next for PHP: read the same i18next JSON translation files as your React, Vue or Svelte frontend and get the same answers. A port of i18next 27 with CLDR plurals (_one/_few/_many), context, interpolation, $t() nesting and fallback languages.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["i18next", "i18n", "translation", "localization", "l10n", "plural", "cldr", "laravel", "symfony", "react-i18next"],
+    "homepage": "https://github.com/Abdulmoueed6Alvi/php-i18next",
+    "authors": [
+        {
+            "name": "Abdul Moueed Alvi",
+            "homepage": "https://github.com/Abdulmoueed6Alvi"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-json": "*",
+        "ext-mbstring": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5 || ^11.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "I18next\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "I18next\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
